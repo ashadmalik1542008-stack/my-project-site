@@ -1,0 +1,262 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sneakers Collection</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css">
+  <script>
+    document.addEventListener("DOMContentLoaded", function () {
+      const buttons = document.querySelectorAll(".btn button");
+      buttons.forEach(function (button) {
+        button.addEventListener("click", function () {
+          button.textContent = "Added to Cart";
+          button.disabled = true;
+        });
+      });
+    });
+    function addToCart(name, image) {
+     alert(name + " added to cart!");
+    }
+  </script>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: Arial, sans-serif;
+      background-color: #f5f5f5;
+    }
+    section {
+      background-color: rgb(53, 53, 53);
+      padding: 20px;
+    }
+    section h1 {
+      color: white;
+      font-size: 28px;
+      font-weight: bold;
+      margin: 0;
+    }
+    input {
+      margin-left: 20px;
+      background-color: white;
+      color: gray;
+      border-radius: 20px;
+      height: 35px;
+      width: 250px;
+      padding-left: 10px;
+      border: none;
+    }
+    .products, .product {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+      padding: 20px;
+      background-color: rgb(222, 222, 222);
+    }
+    .card {
+      background: white;
+      border-radius: 10px;
+      box-shadow: 0px 3px 8px rgba(0,0,0,0.15);
+      width: 230px;
+      text-align: center;
+      padding: 15px;
+      transition: transform 0.2s;
+    }
+    .card:hover {
+            transform: translateY(-5px) rotate(-2deg) ;
+      box-shadow: 0px 0px 30px rgba(126, 73, 73, 0.632);
+    }
+    .card img {
+      width: 200px;
+      height: 200px;
+      object-fit: cover;
+      border-radius: 6px;
+    }
+    .desc {
+      font-size: 13.5px;
+      line-height: 1.5;
+      color: #333;
+      margin-top: 10px;
+      min-height: 60px;
+    }
+    .price {
+      font-weight: bold;
+      font-size: 16px;
+      color: #b12704;
+    }
+    .btn {
+      margin-top: 8px;
+    }
+    button {
+      padding: 10px 15px;
+      border: none;
+      background-color: #575050;
+      color: whitesmoke;
+      border-radius: 5px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+    button:hover {
+      color: #575050;
+      background-color: whitesmoke;
+      border: #575050 2px solid;
+    }
+  </style>
+</head>
+<body>
+  <section>
+    <h1>
+    Formal Collection
+      <input type="search" placeholder="Search sneakers">
+      <i class="fa-solid fa-magnifying-glass" style="color:white; margin-left:10px;"></i>
+      <i class="fa-solid fa-shoe-prints"></i>
+    </h1>
+  </section>
+
+  <!-- ROW 1 -->
+  <div class="products">
+    <div class="card">
+      <img src="https://tse2.mm.bing.net/th/id/OIP.gIFkHIlyqvvBs1lF0u1mKAHaHa?pid=Api&P=0&h=220" alt="">
+      <p class="desc">Lightweight running sneakers with breathable mesh fabric.  
+      Perfect for sports or daily wear.  
+      Offers maximum comfort all day long.</p>
+      <div class="price">44.99$</div>
+      <div class="btn"><button>Add to cart</button></div>
+    </div>
+
+    <div class="card">
+      <img src="https://tse4.mm.bing.net/th/id/OIP.4wtbZ2Exk-bO18Bc3olN3AHaHa?pid=Api&P=0&h=220" alt="">
+      <p class="desc">Casual sneakers with soft inner sole.  
+      Great for travel, walking, or gym use.  
+      Stylish and easy to clean.</p>
+      <div class="price">53.99$</div>
+      <div class="btn"><button>Add to cart</button></div>
+    </div>
+
+    <div class="card">
+      <img src="https://tse1.mm.bing.net/th/id/OIP.qB0pOPTakSQZwMt7qLBbWwHaHa?pid=Api&P=0&h=220" alt="">
+      <p class="desc">Classic high-top sneakers with strong ankle grip.  
+      Designed for streetwear lovers.  
+      Durable outer sole for long-term wear.</p>
+      <div class="price">39.99$</div>
+      <div class="btn"><button>Add to cart</button></div>
+    </div>
+
+    <div class="card">
+      <img src="https://tse4.mm.bing.net/th/id/OIP.ZH30OrV-p3GBOcfd2QGLggHaHa?pid=Api&P=0&h=220" alt="">
+      <p class="desc">Leather sneakers that blend comfort and luxury.  
+      Suitable for semi-formal outfits.  
+      Smooth texture and easy maintenance.</p>
+      <div class="price">79.99$</div>
+      <div class="btn"><button>Add to cart</button></div>
+    </div>
+
+    <div class="card">
+      <img src="https://tse4.mm.bing.net/th/id/OIP.CiwG4SYc2mlMX3sxGpRiDQHaJ4?pid=Api&P=0&h=220" alt="">
+      <p class="desc">Sport performance sneakers with shock absorption.  
+      Perfect for runners and athletes.  
+      Lightweight, tough, and flexible build.</p>
+      <div class="price">158.9$</div>
+      <div class="btn"><button>Add to cart</button></div>
+    </div>
+  </div>
+
+  <!-- ROW 2 -->
+  <div class="product">
+    <div class="card">
+      <img src="https://tse3.mm.bing.net/th/id/OIP.YFGOF_aUcps97Xd98-dM6gHaJQ?pid=Api&P=0&h=220" alt="">
+      <p class="desc">Retro-inspired sneakers with vintage colors.  
+      Soft midsole gives cushioning comfort.  
+      Stylish for all casual events.</p>
+      <div class="price">95.6$</div>
+      <div class="btn"><button>Add to cart</button></div>
+    </div>
+
+    <div class="card">
+      <img src="https://tse2.mm.bing.net/th/id/OIP.Cq2c5K3tv90Lfe88hiF1ywHaEK?pid=Api&P=0&h=220" alt="">
+      <p class="desc">Minimalist sneakers with classic tone.  
+      Easy to match with any outfit.  
+      Designed for long hours of use.</p>
+      <div class="price">120.2$</div>
+      <div class="btn"><button>Add to cart</button></div>
+    </div>
+
+    <div class="card">
+      <img src="https://tse4.mm.bing.net/th/id/OIP.0meA2XG84V-yaYU-kwl7AgHaE8?pid=Api&P=0&h=220" alt="">
+      <p class="desc">Sport-style sneakers with rubber grip base.  
+      Flexible body supports fast motion.  
+      Ideal for outdoor or gym workouts.</p>
+      <div class="price">189.5$</div>
+      <div class="btn"><button>Add to cart</button></div>
+    </div>
+
+    <div class="card">
+      <img src="https://tse2.mm.bing.net/th/id/OIP.e-HxLSLiUNIJ3mgmLOuyUQHaHa?pid=Api&P=0&h=220" alt="">
+      <p class="desc">All-black sneakers with soft footbed.  
+      Elegant yet sporty style.  
+      Suitable for all seasons and outfits.</p>
+      <div class="price">190$</div>
+      <div class="btn"><button>Add to cart</button></div>
+    </div>
+
+    <div class="card">
+      <img src="https://tse1.mm.bing.net/th/id/OIP.lOsM5gUeRnAStPSo74DjOAHaHa?pid=Api&P=0&h=220" alt="">
+      <p class="desc">Chunky sole sneakers with modern look.  
+      Great choice for fashion lovers.  
+      Comfort meets design innovation.</p>
+      <div class="price">179.99$</div>
+      <div class="btn"><button>Add to cart</button></div>
+    </div>
+  </div>
+
+  <!-- ROW 3 -->
+  <div class="product">
+    <div class="card">
+      <img src="https://tse1.mm.bing.net/th/id/OIP.Y52AxZRZvMWcxMQ58irbYwHaHa?pid=Api&P=0&h=220" alt="">
+      <p class="desc">Slip-on sneakers for easy wearing.  
+      Breathable knit upper for airflow.  
+      Lightweight for travel and sports.</p>
+      <div class="price">74.99$</div>
+      <div class="btn"><button>Add to cart</button></div>
+    </div>
+
+    <div class="card">
+      <img src="https://tse4.mm.bing.net/th/id/OIP.RH8vUaFliC6tlOw8db79_gHaE7?pid=Api&P=0&h=220" alt="">
+      <p class="desc">Canvas sneakers with classic lace design.  
+      Durable outer sole for grip.  
+      Timeless design fits every generation.</p>
+      <div class="price">60.99$</div>
+      <div class="btn"><button>Add to cart</button></div>
+    </div>
+
+    <div class="card">
+      <img src="https://tse3.mm.bing.net/th/id/OIP.7k90hsTux8riM07qjsKbigHaE1?pid=Api&P=0&h=220" alt="">
+      <p class="desc">Comfort sneakers with arch support.  
+      Designed for both men and women.  
+      Perfect balance of style and comfort.</p>
+      <div class="price">109.99$</div>
+      <div class="btn"><button>Add to cart</button></div>
+    </div>
+
+    <div class="card">
+      <img src="https://tse3.mm.bing.net/th/id/OIP.2webjosQJZbZOc_nh_nqyAHaHa?pid=Api&P=0&h=220" alt="">
+      <p class="desc">Training sneakers with foam cushioning.  
+      Best choice for fitness routines.  
+      Ensures firm grip on any surface.</p>
+      <div class="price">99.99$</div>
+      <div class="btn"><button>Add to cart</button></div>
+    </div>
+
+    <div class="card">
+      <img src="https://tse1.mm.bing.net/th/id/OIP.FauOaScaONHkGdHXxzc1YAHaGB?pid=Api&P=0&h=220" alt="">
+      <p class="desc">Modern sneakers built for versatility.  
+      Blends urban aesthetics with comfort.  
+      Excellent for casual or sporty outfits.</p>
+      <div class="price">110.99$</div>
+      <div class="btn"><button>Add to cart</button></div>
+    </div>
+  </div>
+</body>
+</html>

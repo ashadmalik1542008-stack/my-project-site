@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <STYLE>
+    div{
+       border-radius: 40px;
+       margin-top: 130px;
+       margin-left: 300px;
+      height: 500px;
+      width: 900px;
+       background-color: rgb(53, 53, 53);
+       border-top-left-radius: 0px;
+       border-top-right-radius: 0px;
+
+    
+    }
+    input{
+      height: 50px;
+      width: 300px;
+      border-radius: 40px;
+      margin-top: 10px;
+      margin-left:80px ;
+      padding-left: 50px;
+      border: none;
+    }
+    .one{
+      height: 100px;
+      width:900px;
+      background-color: rgb(142, 142, 142);
+      position: absolute;
+      top: -95px;
+      border-bottom-left-radius: 10px ;
+      border-bottom-right-radius: 10px;
+      border-top-left-radius: 10px;
+       border-top-right-radius: 10px;
+      
+    }
+    H1{
+      text-align: center;
+      margin-top: 30px;
+      font-size: 50px;
+      font-weight: 500;
+    }
+    
+    button{
+      background-color: gray;
+      height: 50px;
+      width: 200px;
+      font-size: 20px;
+      margin-left: 140px;
+      border-radius: 50px;
+    }
+    button:hover{
+      background-color: rgb(89, 89, 89);
+      color: whitesmoke;
+      box-shadow: 0px 0px 50px 50px ( rgb(104, 104, 104));
+      transition: all 3s ease-in-out;
+      transform: scale(1.1);
+    }
+   
+
+  </STYLE>
+</head>
+<body style="background-color: black ;">
+  <div class="one"><h1>LOGIN NOW </h1></div>
+  <div>
+  <input type="text" placeholder="firstname"><br><br>
+  <input type="text" placeholder="lastname"><br><br>
+  <input type="email" placeholder="email address"><br><br>
+  <input type="password" placeholder="password"><br><br>
+  <input type="number" placeholder="contact"><br><br>
+ <button id="btn" onclick="a()" >LOGIN</button>
+  </div>
+  <script>
+    function a(){
+      let a = document.getElementById("btn").innerHTML = "logged in"; 
+     document.getElementById("btn").style.fontsize="1px"; 
+     
+    }
+  </script>
+</body>
+</html>

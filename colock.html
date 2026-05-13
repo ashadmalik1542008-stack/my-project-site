@@ -1,0 +1,77 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Digital Clock</title>
+<style>
+    body {
+        margin: 0;
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background: #0f0f0f;
+        font-family: Arial, sans-serif;
+    }
+
+    .clock {
+        color: #00ffcc;
+        font-size: 70px;
+        letter-spacing: 3px;
+        padding: 20px 40px;
+        border: 2px solid #00ffcc;
+        border-radius: 10px;
+        box-shadow: 0 0 20px #00ffcc;
+    }
+</style>
+</head>
+<body>
+
+<div class="clock" id="clock">00:00:00</div>
+
+<script>
+function updateClock() {
+    const now = new Date();
+    let hours = now.getHours();
+    let minutes = now.getMinutes();
+    let seconds = now.getSeconds();
+
+    hours = hours < 10 ? "0" + hours : hours;
+    minutes = minutes < 10 ? "0" + minutes : minutes;
+    seconds = seconds < 10 ? "0" + seconds : seconds;
+
+    document.getElementById("clock").textContent =
+        `${hours}:${minutes}:${seconds}`;
+}
+
+setInterval(updateClock, 1000);
+updateClock();
+</script>
+
+</body>
+</html> -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body> 
+    <p></p>
+    <script>
+        
+   let data ={
+    name:"zunair",
+   fname:"adnan",
+   class:"11th",
+   skills:"html css js json bootstrap jquery "
+   }
+  for(let dta in data){
+    document.querySelector("p").innerHTML =dta + ":" + data[dta];
+  }
+
+
+    </script>
+</body>
+</html>

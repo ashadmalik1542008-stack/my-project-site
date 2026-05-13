@@ -1,0 +1,248 @@
+ 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bags Collection</title>
+      <script src=""></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css">
+  <script>
+    document.addEventListener("DOMContentLoaded", function () {
+      const buttons = document.querySelectorAll(".btn button");
+      buttons.forEach(function (button) {
+        button.addEventListener("click", function () {
+          button.textContent = "Added to Cart";
+          button.disabled = true;
+        });
+      });
+    });
+    function addToCart(name, image) {
+      alert(name + " added to cart!");
+    }
+  </script>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: Arial, sans-serif;
+      background-color: #f5f5f5;
+    }
+    section {
+      background-color: rgb(53, 53, 53);
+      padding: 20px;
+    }
+    section h1 {
+      color: white;
+      font-size: 28px;
+      font-weight: bold;
+      margin: 0;
+    }
+    input {
+      margin-left: 20px;
+      background-color: white;
+      color: gray;
+      border-radius: 20px;
+      height: 50px;
+      width: 500px;
+      padding-left: 10px;
+      border: none;
+      margin-left: 50px;
+      box-shadow:  0px 10px 20px rgb(26, 24, 24);
+    }
+    .products, .product {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+      padding: 20px;
+      background-color: rgb(222, 222, 222);
+    }
+    .card {
+      background: white;
+      border-radius: 10px;
+      box-shadow: 0px 3px 8px rgba(0,0,0,0.15);
+      width: 230px;
+      text-align: center;
+      padding: 15px;
+      transition: transform 0.2s;
+    }
+    .card:hover {
+      transform: translateY(-5px) rotate(-2deg) ;
+      box-shadow: 0px 0px 30px rgba(126, 73, 73, 0.632);
+    }
+    .card img {
+      width: 200px;
+      height: 200px;
+      object-fit: cover;
+      border-radius: 6px;
+    }
+    .card p {
+      font-size: 14px;
+      line-height: 1.5;
+      margin: 10px 0;
+      color: #333;
+      min-height: 60px; 
+    }
+    .price {
+      font-weight: bold;
+      font-size: 16px;
+      color: #b12704;
+    }
+    .fa-shirt {
+      font-size: 40px; 
+      margin-left: 1000px;
+    }
+    .btn {
+      margin-top: auto;
+      text-align: center;
+    }
+    button {
+      padding: 10px 15px;
+      border: none;
+      background-color: #575050;
+      color: whitesmoke;
+      border-radius: 5px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+    button:hover {
+      color: #575050;
+      background-color: whitesmoke;
+      border: #575050 5px solid;
+    }
+    i{
+      position: absolute;
+      top: 30px;
+      left: 770px;
+      z-index: 1;
+      text-shadow: 0px 0px 60px #050505;
+    }
+  </style>
+</head>
+<body>
+  <section>
+    <h1>
+      Sneaker Collection
+      <input type="search" placeholder="Search products">
+      <i class="fa-solid fa-magnifying-glass" style="color:white; margin-left:10px;"></i>
+    </h1>
+  </section>
+
+  
+  <div class="products">
+    <div class="card">
+      <img src="https://tse4.mm.bing.net/th/id/OIP.f9SN6t8U-XyV9fxNX5TTcwHaHa?pid=Api&P=0&h=220" alt="Bag 1">
+      <p>Stylish casual shirt made with soft cotton fabric. Perfect for all-day comfort. Modern fit and durable stitching.</p>
+      <div class="price">44.99$</div>
+      <div class="btn"><button onclick="addToCart()">add to cart</button></div>
+    </div>
+
+    <div class="card">
+      <img src="https://tse2.mm.bing.net/th/id/OIP.2SPIY-DN9ofnKGZZCahlvAHaE0?pid=Api&P=0&h=220" alt="Bag 2">
+      <p>Premium design shirt for casual and formal wear. Breathable material ensures cool comfort. Elegant color tone.</p>
+      <div class="price">53.99$</div>
+      <div class="btn"><button onclick="addToCart()">add to cart</button></div>
+    </div>
+
+    <div class="card">
+      <img src="https://tse1.mm.bing.net/th/id/OIP.bUZrjbXMjgxPoqV9kB-P-wHaHa?pid=Api&P=0&h=220" alt="Bag 3">
+      <p>Classic white shirt ideal for office or events. Tailored for a flattering fit. Wrinkle-resistant easy-care fabric.</p>
+      <div class="price">39.99$</div>
+      <div class="btn"><button onclick="addToCart()">add to cart</button></div>
+    </div>
+
+    <div class="card">
+      <img src="https://tse1.mm.bing.net/th/id/OIP.oOk7Nf6ULewSugt4Vto2mgHaD4?pid=Api&P=0&h=220" alt="Bag 4">
+      <p>Elegant linen shirt with a soft finish. Lightweight and stylish. A great addition to your summer wardrobe.</p>
+      <div class="price">79.99$</div>
+      <div class="btn"><button onclick="addToCart()">add to cart</button></div>
+    </div>
+
+    <div class="card">
+      <img src="https://tse1.mm.bing.net/th/id/OIP.hhydiab8NfyVuopTMw9XKAHaLH?pid=Api&P=0&h=220" alt="Shirt 5">
+      <p>Comfortable denim-style shirt. Fashionable look with high-quality fabric. Designed for long-lasting wear.</p>
+      <div class="price">158.9$</div>
+      <div class="btn"><button onclick="addToCart()">add to cart</button></div>
+    </div>
+  </div>
+
+  
+  <div class="product">
+    <div class="card">
+      <img src="https://tse4.mm.bing.net/th/id/OIP.qrwmKVhRpzZPVOpybJge9wHaHF?pid=Api&P=0&h=220" alt="">
+      <p>Soft cotton blend shirt offering premium comfort. Sleek design that complements any outfit style easily.</p>
+      <div class="price">95.6$</div>
+      <div class="btn"><button onclick="addToCart()">add to cart</button></div>
+    </div>
+
+    <div class="card">
+      <img src="https://cdn.media.amplience.net/i/mrpricegroup/01_102108008_SI_00" alt="">
+      <p>Trendy slim-fit shirt with unique pattern. Perfect for parties and outings. Breathable and easy-care material.</p>
+      <div class="price">120.2$</div>
+      <div class="btn"><button onclick="addToCart()" >add to cart</button></div>
+    </div>
+
+    <div class="card">
+      <img src="https://tse1.mm.bing.net/th/id/OIP.SbeoTA7WepV2jCSkvx6-3gHaEm?pid=Api&P=0&h=220" alt="">
+      <p>Classic checkered shirt with soft texture. Ideal for casual weekends. Strong fabric and neat stitching.</p>
+      <div class="price">189.5$</div>
+      <div class="btn"><button onclick="addToCart()">add to cart</button></div>
+    </div>
+
+    <div class="card">
+      <img src="https://tse2.mm.bing.net/th/id/OIP.H0v_IsLuylPgj6Oa_Fcg8QHaFL?pid=Api&P=0&h=220" alt="">
+      <p>Elegant striped shirt with breathable weave. Adds sophistication to your look. Durable and machine-washable.</p>
+      <div class="price">190$</div>
+      <div class="btn"><button onclick="addToCart()">add to cart</button></div>
+    </div>
+
+    <div class="card">
+      <img src="https://tse2.mm.bing.net/th/id/OIP.rh_CvqA0t9eHeTEbk6yeRQHaFj?pid=Api&P=0&h=220" alt="">
+      <p>Stylish modern cut shirt with elegant texture. Lightweight and soft feel. Perfect blend of style and comfort.</p>
+      <div class="price">179.99$</div>
+      <div class="btn"><button onclick="addToCart()"> add to cart</button></div>
+    </div>
+  </div>
+
+  
+  <div class="product">
+    <div class="card">
+      <img src="https://tse4.mm.bing.net/th/id/OIP.QVlUGhtkqjQffkt6Zu3JHwHaDt?pid=Api&P=0&h=220" alt="">
+      <p>Premium casual wear shirt crafted from pure cotton. Perfect for everyday use. Stylish design and comfort fit.</p>
+      <div class="price">74.99$</div>
+      <div class="btn"><button onclick="addToCart()">add to cart</button></div>
+    </div>
+
+    <div class="card">
+      <img src="https://tse2.mm.bing.net/th/id/OIP.MIsA6Mxp96EipGjiWk9z9QHaE8?pid=Api&P=0&h=220" alt="">
+      <p>Classic button-down shirt ideal for casual wear. Comfortable stretch material. Available in multiple sizes.</p>
+      <div class="price">60.99$</div>
+      <div class="btn"><button>add to cart</button></div>
+    </div>
+
+    <div class="card">
+      <img src="https://tse1.mm.bing.net/th/id/OIP.ue85Y_VtQs1B4OHAayVDAAHaDu?pid=Api&P=0&h=220" alt="">
+      <p>Soft pastel tone shirt with elegant finish. Easy to pair with jeans or chinos. Made for stylish comfort daily.</p>
+      <div class="price">109.99$</div>
+      <div class="btn"><button onclick="addToCart()">add to cart</button></div>
+    </div>
+
+    <div class="card">
+      <img src="https://tse4.mm.bing.net/th/id/OIP.Zdq5t7C16UYuxH0W8E0slQHaD4?pid=Api&P=0&h=220" alt="">
+      <p>Modern shirt design with breathable fabric. High-quality material for long use. Suitable for all occasions.</p>
+      <div class="price">99.99$</div>
+      <div class="btn"><button onclick="addToCart()">add to cart</button></div>
+    </div>
+
+    <div class="card">
+      <img src="https://tse4.mm.bing.net/th/id/OIP.0dqHaAHt4HEG_RgUHjIdGwHaHa?pid=Api&P=0&h=220" alt="">
+      <p>Elegant long-sleeve shirt for formal events. Smooth cotton blend. Perfectly tailored for style and comfort.</p>
+      <div class="price">110.99$</div>
+      <div class="btn"><button onclick="addToCart()">add to cart</button></div>
+    </div>
+  </div>
+
+</body>
+</html>
+

@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sneakers Collection</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css">
+  <script>
+    document.addEventListener("DOMContentLoaded", function () {
+      const buttons = document.querySelectorAll(".btn button");
+      buttons.forEach(function (button) {
+        button.addEventListener("click", function () {
+          button.textContent = "Added to Cart";
+          button.disabled = true;
+        });
+      });
+    });
+    function addToCart(name, image) {
+      alert(name + " added to cart!");
+    }
+  </script>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: Arial, sans-serif;
+      background-color: #f5f5f5;
+    }
+    section {
+      background-color: rgb(53, 53, 53);
+      padding: 20px;
+    }
+    section h1 {
+      color: white;
+      font-size: 28px;
+      font-weight: bold;
+      margin: 0;
+    }
+    input {
+      margin-left: 20px;
+      background-color: white;
+      color: gray;
+      border-radius: 20px;
+      height: 50px;
+      width: 500px;
+      padding-left: 10px;
+      border: none;
+      margin-left: 50px;
+      box-shadow:  0px 10px 20px rgb(26, 24, 24);
+    }
+    .products, .product {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+      padding: 20px;
+      background-color: rgb(222, 222, 222);
+    }
+    .card {
+      background: white;
+      border-radius: 10px;
+      box-shadow: 0px 3px 8px rgba(0,0,0,0.15);
+      width: 230px;
+      text-align: center;
+      padding: 15px;
+      transition: transform 0.2s;
+    }
+    
+    i{
+      position: absolute;
+      top: 30px;
+      left: 770px;
+      z-index: 1;
+      text-shadow: 0px 0px 60px #050505;
+    }
+    .card:hover {
+            transform: translateY(-5px) rotate(-2deg) ;
+      box-shadow: 0px 0px 30px rgba(126, 73, 73, 0.632);
+        }
+    .card img {
+      width: 200px;
+      height: 200px;
+      background-color: #ccc; /* placeholder background */
+      border-radius: 6px;
+    }
+    .price {
+      font-weight: bold;
+      font-size: 16px;
+      color: #b12704;
+    }
+    .btn {
+      margin-top: 8px;
+    }
+    button {
+      padding: 10px 15px;
+      border: none;
+      background-color: #575050;
+      color: whitesmoke;
+      border-radius: 5px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+    button:hover {
+      color: #575050;
+      background-color: whitesmoke;
+      border: #575050 2px solid;
+    }
+  </style>
+</head>
+<body>
+  <section>
+    <h1>
+      Joggers Collection
+      <input type="search" placeholder="Search sneakers">
+      <i class="fa-solid fa-magnifying-glass" style="color:white; margin-left:10px;"></i>
+    </h1>
+  </section>
+
+  
+  <div class="products">
+    <div class="card">
+      <img src="data:image/jpeg;base64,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" alt="">
+      <P>> Built for speed and comfort with a bold modern design.
+> Lightweight material keeps every step effortless.
+> Perfect for workouts, casual wear, or everyday adventure.
+</P>
+      <div class="price">44.99$</div>
+      <div class="btn"><button>Add to cart</button></div>
+    </div>
+
+    <div class="card">
+      <img src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wCEAAkGBxMSEhUTEBIVFhUXFRAVFhUWFRUVFhUVFRUWFhUVFRcYHSggGBolHRUXITEhJSktLi4uFx8zODMsNygtLisBCgoKDg0OGBAQGy0dHSUuLSstLS0tKystLS0tLS0uLS0tLS0rKy0tLS03LTUtLSstLS0tLS0rKystLS0tLS44K//AABEIAOEA4QMBIgACEQEDEQH/xAAcAAEAAQUBAQAAAAAAAAAAAAAAAgEDBAUGBwj/xAA+EAACAQICBwUFBAkFAQAAAAAAAQIDEQQhBQYSMUFRYRNxgZGhIjJCscFSctHwBxQzU2KCkrLhFRYjQ/Gi/8QAGQEBAQEBAQEAAAAAAAAAAAAAAAECAwQG/8QAIhEBAQACAgICAgMAAAAAAAAAAAECEQMSIVETYQSxBSIx/9oADAMBAAIRAxEAPwD3EAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACjkuLRptPY5xahB2yvK3ovn6GJg68m3nuVzx383jnN8Pnbr8V6dnRuoua8y3LExXH0ZgxxCYlVR7HJsoTTV07okazC1Nma5Syffwf08TZgAC1VqcEBOVRLJtEjAnAt1qs1C0c+XO3IDZg1W00rXa7sjJwGN7S64q2dsn1QGYAAAAAAAAAAAAAAAAAAAAAFJySTb3LNlTWaw13GlZfFJR8LSb/ALTHLn0wuXqLjN2Rztes5zlN8XfuXBeRsMCvYm/ur5mspmww07U5dGn6Hzf8fe35cyv3+nv5prj1GJLEWb72ZFDFGnlWKU8QfTPA6aFRSRs8Lirq0t/Pn/k0Ojoylmllze7/ACbeNNpAX54hvdki2ncpBFXSs203nw/AorJpGP8ArK2tlKV/uu3mZKViM6dyjCnVu7bM+V9lteaJYej2d7Sefp3F5VUns3V+S/PQpWpKSs80+A37F3R2kVUbhvaV78GvzyNgaHAw7JvY3deD5dUbPC4q72Ze9m11REZYAAAAAAAAAAAAAAAAAAHLa+4hxhSUd/aOdueyrNeKk14nUnBa84narqC+CK85Zv02THJJcbK3h/rbaIhSqQjUi9pSV88rPimuDTVmuhsp0otWtk8uRwegtKPDze1+ym/a/hluU18n4Pgd1Tqpq6aa5mOLi48J/SSLncrfNa+egKb3Smuia+qMnDaJpQzUE3zl7T9ckZSmSTOrC4rDb5ELEkBXZvn+WVjIkhKNwLU6XtbSfC1uG/f3k3Hnn+eQTIYik5bLjK1ndq19pWeXTg79Ci3iMDTnKMpRTlB3i1dNdLreujyKVa0Y5OSXRtIydjn+Bbq0IyVnFZbstz6FRjOtF/EvNFvD05Ko5xldNZp8GuXQy9lLkQlNcyqyaWNzUZ2Te78DMOdpYeaq7antJ71K3s8Vs2Nn+vOPv22ee5r8TIzwAEAAAAAAAAAAAAAA8r0tX7WtUnznJruvaPpY9G01iuzoVJXs9mSX3mrR9TzFnPkrpxxSMbnTanYpOMqUt8HeN/sPhnyd/Bo5e5m6Er9niab4SexLqpKy/wDrZ8jON1W8puPQESKFTq4hVFAgLiJIiipUJRIp2JlHG4CrFu1nufmiln/4IytkSnmnbfZ25X4XGxZq4eMlaSv35kFh4x+FdMkTwznsrtFFSt7VneN+jsm14FZwvvbfTd8iqtyZr6uFm6imp3St7DtspbnZrPPrcy3hoL4V45/Mle/uii68bKNsk1x52NhGSautzOexVKpe6ldcYWtfqnz6PLuNjo7FZKLy5fgybNNiAAgAAAAAAAAAAMHS9GM4bMldN2a8GcJpLQVSldw9uHNe8vvR+q9DvdISXsq+ebt0Vrv1XmYyRnLHbWOVjzctzq7LjP7Moy/pal9Du9IaFpVc3HZl9qOT8VuZy2mNA1KUJPKUEnea4LjtLh37jncbHWZSu9TKmv0Fiu1w9KfFxSl96Psy9UzPOrikVIlUBNFSKJAVKlAVFXG5C7X53lyJWSuBQsQcne6tm7O901waLkGSYVjVqStnn395d2LIrURR9SC1KBbnSW8vyZBxbAnhsZZ7M925S+jNgap0kTp1pR6rk/pyA2QLNHERl0fJl4qAAAAAAAAPONe9Ozhi4qlKzoq3NNzSlJNcVbZXgbHQetlGtaNRqlU5SfsSf8Mvo/U5r9IVCUMbNyWU1CUeqUYxdu5r1XM5lmN2V1mMse3XKpHlGiNZa+Hsoy2ofYndr+V74+GR2uidb8PVspPsp8p+74T3edizKVi4WNrhsFGjKXZq0Jty2VuhP4muSdt3BrqZcZE4yur8Huad0+4hOkn0fNb/APJUSTKlm7jvzXNfVFyMr7gLhJFtEkBMqURgYnTeHpu06sb8leTXR7N7MDZFUaSWtOF/eP8AonyvyL9DWDDS3Vo/zPZ/usNw1WwnEpd/mxWjiIT9yUZdzT+RNxAtXfL5CzZcaKAQ2ShMi0BEo0SAFuUCcK8o8brr+IsUaAvrGxt7V14N/Iv0a0Zq8JKS5p3RqcZiadNXqSUe/e+5b34HI6R043UU8Nem1dOe5z5KUdzS638CXLSzHb0cHLav619pJUq6Sk8ozWSk+Ca4N+vQ6ksu0s0AAqNbpzRMMRDZnFPfa6zV+MXvT7jyjTOruIw0ntU3OnnapHPuvHeu/NHtJGUE96JZtqZafPsKie58WvFb0TTPZNKaqYavdyppS+0smuqZxmkv0dVoScqFVTjZWhO0WrXzUks3mvIzcW5n7ajVrTUsPVj7T7JtKcb+zZ5OVuDW/wAD1dHjWJ0PiqV+1w9RWbzVpK18nddDs9X9cqPZwp13KMoxUXO21F2yTds0/AuPhMvPmOyLUqWd1k/R96KYbFQqR2qc4zXOLTXoXjTmtRnweXyfcytWtGMXKTSSV23wRNo0msmAq1IJU3eKd5Q4vlZ8bb7MlWeWm0xrBOs3CleNPdylJZ7+S6GqhBL8+P1KOGy7NWa3p5PxBxt27yaNlcvytxB01+c/n3Jkmyl2RVFStmnZ+OXdn3+hm4fS2Ip+5Wl3Se2uW6XDj4mGVuNmm+oa4Vl79OEvOD+q3XM+jrjTfv0px+64yXzXf4nJho13rPSO2hrRhn8Ul3wl9Lk/9yYX97y+GfHd8JwuwVcR3qfHHbPWXDcKjf8AJP8AAtT1poLdtv8Alt82jjdlFcluHenxx01bW37FG/WUvoka7Faw4ieSagv4FZ/1O78rGsjMSJ2rXWRGom23JuT4tttvhm2QnkSk7GPXrJLMirU5ZnpuqGl/1igtqSdSHszzzf2ZeK480zyHF4y+5GfqVi5QxtFp22p7DzsnGeVnzzt4pGsbqs547j2sAHZwAAAAAEZQT3o02lNVMLiL9pRjd8V7L80bsAcVU1DjTe1hatSnJbntN+F99iC0ljMNliaXbQ/eQsprq1ufp3ncEZwTyaC7aLRmmKOIX/FNN8YvKa74vPxWRnGg07qNTqvtMPUlQqXUrxScb3u3svc30a3mDV0li8DZYqPbUr27RZTX3nu89/Mhr06LG6Pp1f2kE3z3SXiszRY7VlrOjK/8Msn4S3PxsbXRunKFe3Z1FtfYl7MvJ7/C5siXGVZlY87xOEnTdqkXHvWT7nuZaPSWk8nZ9N5rsToKhP4Nl84PZ9N3oYuDc5PbhCp1VbVOPwVJL7yT+VjCqaq1vhnTfe5L6Getb7xorkrmfW1fxMX+z2usWmvnctf6RX/cz/pbJpdxibRRszv9HxH7mfkUloXEfuZ+Q1TcYDkR2jYf6FiH/wBM/T8QtX8S/wDqfnH8Rqm4wY1CvaGzp6r4l74xXfNfQyKWqFZ+9OnHu2pP5L5l61O0c9WmanG4jNnQa24CnhlCCqOdR3cuCUeGXV83wOUzk7RTbe5JXb8s2NLL42tNs6XUTRM62KpySexTlGpOXBbLvFdW2ll3mx1b1Aq1bTxV6cN+xl2kvD4PHPoel6PwFOhBU6MFGK4Li+be9vqzpMXPLNkgA25AAAAAAAAAAAEalNSVmk1yZIAclpbULDVW50r0Z2teLbhvvnTvbysah4LSuEaVNLEwulbai7Ln7bjJdybPRATS9nCw1wUHs4uhUpS7tqPenk34XNvhNPYap7leF+Tey/KVmbnHaOpVo7NanGa5SSdnzXJ9TmtIfo7wlT3XVpZp/wDHU5O9vbUsugXw30JXV001zWZI4ut+jurB3w+Jty2oyg/6ov6Fr/belYXUcSmsrLtajatvzlwfcDU9u4YOBnhNMR3zk/uyi8vFGHiK+lkn+2vZ2yjv4Xsga+3paKs8jlV0lJLtP1m9ldRnJK/G2e41WkcLjpRtGlUvl7U3td+TvcbNT29prY+lD36tOP3pxXzZr6+tGEjvxEH928/7UzxSlonSG0m4t2vls2TurZqNrmWtEY6XwNd0fxuPJ4el4nX/AAyv2anUtdZJJXXBtu68jntKfpDrNWowjTvxvty71fL0OYw+qWJe+Mld3e/NvibbB6nVVvixo3GvpudablUlJt72823zu/DyOo0LRjTzhFJ8+PmXsFqxUXwm8wmr81vQ1EttZmjtJSVrnR0Ku0ro0+F0NbebmjTUVZFRMAAAAAAAAAAAAAAAAAAAAAAAApYqAKbK5EezXJeRMAQ7GP2V5DsY/ZXkTAEOyjyXkVVNckSAFNlFQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD/9k=" alt="">
+      <P>> Designed with precision and style for the modern look.
+> Breathable fabric and soft cushioning for ultimate comfort.
+> Ideal for workouts, walks, or daily fashion statements.
+</P>
+      <div class="price">53.99$</div>
+      <div class="btn"><button>Add to cart</button></div>
+    </div>
+
+    <div class="card">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTC2S21coy5hmAqcsLRxDfuq_ubloUXEs1stA&s" alt="">
+      <P>> Modern design meets all-day comfort and style.
+> Cushioning for impact absorption on every step.
+> A sleek look that blends with sporty and casual outfits alike.
+</P>
+      <div class="price">39.99$</div>
+      <div class="btn"><button>Add to cart</button></div>
+    </div>
+
+    <div class="card">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRUns6whsAwpWQd-IQA4S_k5JvJ0nQ36gsaLg&sc"  alt="">
+       <P>> A bold sole and sleek upper combine for maximum impact.
+> Designed to offer comfort, flexibility, and support in motion.
+> A modern sneaker choice blending function with fashion.
+</P>      
+      <div class="price">79.99$</div>
+      <div class="btn"><button>Add to cart</button></div>
+    </div>
+
+    <div class="card">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRqaxpY9uyaC-0TXzF241_3BfWd6-si5ovM2Q&s" alt="">
+      <P>> Stylish low-top design with clean aesthetics.
+> Soft cushioning underfoot for all-day wear.
+> A versatile look that goes from casual to semi-dress effortlessly.
+</P>
+      <div class="price">158.9$</div>
+      <div class="btn"><button>Add to cart</button></div>
+    </div>
+  </div>
+
+  
+  <div class="product">
+    <div class="card">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTzT_DX7sjqevx_6BRn_7iLUdnN5c7Uptrcrw&s" alt="">
+      <P>> Modern silhouette meets everyday comfort and utility.
+> Breathable design and soft interior make each step smooth.
+> Built for versatility — great for errands, walks, or style.
+</P>
+      <div class="price">95.6$</div>
+      <div class="btn"><button>Add to cart</button></div>
+    </div>
+
+    <div class="card">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQF-SZz3csSNw-omaC3o5ywGw0yVX9uxveAUA&s" alt="">
+      <P>> Clean lines and subtle texture make these stand out.
+> Lightweight cushioning offers all-day comfort.
+> Perfect for pairing with casual or sporty outfits.
+</P>
+      <div class="price">120.2$</div>
+      <div class="btn"><button>Add to cart</button></div>
+    </div>
+
+    <div class="card">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQIHWHpbvrn9os_zVU2dBW1KCPffGGQGqZmJw&s" alt="">
+      <P>> Engineered for performance and effortless style.
+> Mesh panels promote airflow to keep feet fresh.
+> Ideal for both active days and laid-back fashion.
+</P>
+      <div class="price">189.5$</div>
+      <div class="btn"><button>Add to cart</button></div>
+    </div>
+
+    <div class="card">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRlbv7iuXmg2-qhVVzQ4eQS8mmshKiLpaPlkg&s" alt="">
+      <P>> A bold design meets premium comfort in these kicks.
+> Cushioned footbed and flexible sole support every stride.
+> Ideal for casual outings, workouts, or streetwear flair.
+</P>
+      <div class="price">190$</div>
+      <div class="btn"><button>Add to cart</button></div>
+    </div>
+
+    <div class="card">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZF5htUyb9Vg6JTDmIgKgC1dIc8XCuJIl_VQ&s" alt="">
+      <P>> Sleek silhouette with performance in every stitch.
+> Engineered for breathability, flexibility, and support.
+> A perfect fusion of fashion and function for daily wear.
+</P>
+      <div class="price">179.99$</div>
+      <div class="btn"><button>Add to cart</button></div>
+    </div>
+  </div>
+
+  
+  <div class="product">
+    <div class="card">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSlS5bVagLvsog8WCNngxnazAlJlMWcNX5zeg&s" alt="">
+      <P>> These sneakers blend bold style with everyday functionality.
+> Soft cushioning ensures comfort on long walks or runs.
+> A versatile choice that complements both sporty and casual looks.
+</P>
+      <div class="price">74.99$</div>
+      <div class="btn"><button>Add to cart</button></div>
+    </div>
+
+    <div class="card">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSS1oZAiTVMqqQWlIjxHkxFuuvv3NKHlMGXrw&s" alt="">
+      <P>> Effortlessly stylish sneakers built for all-day wear.
+> Lightweight, cushioned sole supports every step.
+> Designed for versatility — perfect for gym or street.
+</P>
+      <div class="price">60.99$</div>
+      <div class="btn"><button>Add to cart</button></div>
+    </div>
+
+    <div class="card">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSf9mgVLid3SyWzyBvNAcIAD6yZyeUiKoG66w&s" alt="">
+      <P>Crafted for modern style with durable materials.
+Breathable and flexible — built for daily movement.
+Perfect blend of performance and everyday appeal.</P>
+      <div class="price">109.99$</div>
+      <div class="btn"><button>Add to cart</button></div>
+    </div>
+
+    <div class="card">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1LJZDtw2K29yaBDJ_9madlASzNgHNuzmW1g&s" alt="">
+      <P>Sleek design meets everyday comfort with these trainers.
+Cushioned soles support you on long walks or daily commutes.
+Timeless style suits both gym sessions and streetwear looks.</P>
+      <div class="price">99.99$</div>
+      <div class="btn"><button>Add to cart</button></div>
+    </div>
+
+    <div class="card">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4hNV9gde3l3SYn6gl833qPkcHeqEOWsuiog&s" alt="">
+      <P>These lightweight sneakers offer both style and comfort.
+The breathable knit upper keeps your feet cool all day.
+Ideal for casual wear or active outings, they’re versatile and trendy.</P>
+      <div class="price">110.99$</div>
+      <div class="btn"><button>Add to cart</button></div>
+    </div>
+  </div>
+
+</body>
+</html>
